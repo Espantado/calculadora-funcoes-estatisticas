@@ -1,6 +1,6 @@
 # Calculadora de Funções e Estatística
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Calculadora com menu de operações matemáticas e estatísticas usadas em aula:
